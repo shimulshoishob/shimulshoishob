@@ -23,7 +23,7 @@
 ## 🧑‍💻 About Me
 
 - 🎓 Computer Science & Engineering student at **East West University**
-- 🔭 Currently working on **Machine Learning, EMG Signal Processing & Human-Computer Interaction**
+- 🔭 Currently working on **Machine Learning, Signal Processing & Human-Computer Interaction**
 - 🌱 Currently learning **Advanced Machine Learning, Computer Networks, Embedded Systems & Systems Programming**
 - 🔬 Interested in **AI/ML, Signal Processing, HCI and intelligent systems**
 - 👯 Open to collaborating on **Open Source, AI/ML and Research Projects**
@@ -38,7 +38,6 @@
 My current interests include:
 
 - 🧠 Machine Learning & Deep Learning
-- 🧬 EMG Signal Processing
 - 🤝 Human-Computer Interaction
 - 🦾 Human-Machine Interaction
 - 🌐 Computer Networks
