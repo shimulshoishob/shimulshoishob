@@ -1,67 +1,62 @@
-<!-- Animated header banner -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:6366f1,100:06b6d4&text=Hi%2C%20I'm%20Shimul&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Welcome%20to%20my%20corner%20of%20GitHub&descAlignY=58&descSize=18" alt="Header banner" />
-</div>
-
-<!-- Typing animation -->
-<div align="center">
-  <a href="https://github.com/shimulshoishob">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=650&lines=Student+at+East+West+University;Building+projects+in+Python%2C+Java+%26+C%2B%2B;Learning+Machine+Learning+step+by+step;%F0%9F%8E%AF+Focusing+on+growth" alt="Typing animation" />
-  </a>
-</div>
-
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=shimulshoishob&style=flat-square&color=6366f1&label=Profile+views" alt="Profile views" />
-<a href="https://github.com/shimulshoishob?tab=followers"><img src="https://img.shields.io/github/followers/shimulshoishob?style=flat-square&logo=github&color=06b6d4" alt="Followers" /></a>
-<a href="https://github.com/shimulshoishob?tab=repositories"><img src="https://img.shields.io/github/stars/shimulshoishob?style=flat-square&logo=github&color=6366f1" alt="Stars" /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:6366f1,100:06b6d4&text=Shimul%20Kumar%20Shoishob&fontColor=ffffff&fontSize=40&fontAlignY=38&desc=CSE%20Student%20%E2%80%A2%20East%20West%20University&descAlignY=58&descSize=18" width="100%" alt="Shimul Kumar Shoishob, CSE student at East West University" />
+
+<a href="https://github.com/shimulshoishob">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Engineering+Student;Exploring+Machine+Learning+%26+Signal+Processing;Curious+about+Human-Computer+Interaction;Learn+%E2%86%92+Build+%E2%86%92+Research+%E2%86%92+Repeat" alt="Typing animation" />
+</a>
+
+<br />
+
+<a href="https://www.linkedin.com/in/shimulkumarshoishob"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:shimulkumarshoishob@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://komarev.com/ghpvc/?username=shimulshoishob&style=for-the-badge&color=6366f1&label=Profile+views" alt="Profile views" />
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## 👋 About Me
 
-- 🎓 Computer Science & Engineering student at **East West University**
-- 🔭 Currently working on **Machine Learning, Signal Processing & Human-Computer Interaction**
-- 🌱 Currently learning **Advanced Machine Learning, Computer Networks, Embedded Systems & Systems Programming**
-- 🔬 Interested in **AI/ML, Signal Processing, HCI and intelligent systems**
-- 👯 Open to collaborating on **Open Source, AI/ML and Research Projects**
-- 🤝 Interested in learning more about **Deep Learning, MLOps and Research Methodology**
-- 💬 Ask me about **Python, C/C++, Machine Learning, Signal Processing and HCI**
-- ⚡ I enjoy building things that connect **software, hardware and human interaction**
+I'm a **Computer Science & Engineering** student at **East West University**. I enjoy building things that connect **software, hardware and human interaction**, and I want to use computing and intelligent systems to solve practical, real-world problems.
+
+| | |
+|---|---|
+| 🎓 **Studying** | Computer Science & Engineering, East West University |
+| 🔭 **Working on** | Machine Learning, Signal Processing and Human-Computer Interaction |
+| 🌱 **Learning** | Advanced Machine Learning, Computer Networks, Embedded Systems, Systems Programming |
+| 🤝 **Open to** | Open source, AI/ML and research collaborations |
+| 💬 **Ask me about** | Python, C/C++, Machine Learning, Signal Processing, HCI |
 
 ---
 
 ## 🔬 Research Interests
 
-My current interests include:
+<div align="center">
 
-- 🧠 Machine Learning & Deep Learning
-- 🤝 Human-Computer Interaction
-- 🦾 Human-Machine Interaction
-- 🌐 Computer Networks
-- ⚙️ Embedded & Intelligent Systems
-- 🌱 Green & Sustainable Computing
-- 📊 Data Science & Applied AI
+| 🧠 Intelligence | 🤝 Interaction | ⚙️ Systems |
+|:---:|:---:|:---:|
+| Machine Learning | Human-Computer Interaction | Embedded & Intelligent Systems |
+| Deep Learning | Human-Machine Interaction | Computer Networks |
+| Data Science & Applied AI | Signal Processing | Green & Sustainable Computing |
 
-> I'm especially interested in using computing and intelligent systems to solve practical real-world problems.
+</div>
 
 ---
 
-## Tech stack
+## 🛠️ Tech Toolbox
 
 <div align="center">
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,java,cpp&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java&theme=dark" alt="Python, C, C++, Java" />
 
-**Tools and platforms**
+**Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Git, GitHub, VS Code, Linux" />
 
-**Data and ML**
+**Data & Machine Learning**
 
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 <img src="https://img.shields.io/badge/Machine%20Learning-6366f1?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
@@ -70,36 +65,47 @@ My current interests include:
 
 ---
 
-## GitHub stats
-<div  align="center">
-  </picture>
-</a>
+## 🚀 Featured Projects
 
-<a href="https://github.com/shimulshoishob">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=shimulshoishob&theme=tokyonight&hide_border=true" />
-    <img alt="Streak stats" src="https://streak-stats.demolab.com?user=shimulshoishob&theme=default&hide_border=true" />
-  </picture>
-</a>
+| Project | Built with | What it is |
+|---|---|---|
+| 🤖 [**MachineLearning_CSE475**](https://github.com/shimulshoishob/MachineLearning_CSE475) | Jupyter Notebook | Machine learning study material with code examples |
+| 💬 [**Java Chat Application**](https://github.com/shimulshoishob/JAVA-chat-application-) | Java | A chat app built with sockets and a GUI |
+| 📝 [**Python To-Do App**](https://github.com/shimulshoishob/gui_python_todo_app) | Python | A to-do application with a graphical interface |
+| 🧩 [**The Puzzle Man**](https://github.com/shimulshoishob/The_Puzzle_Man) | C++ | A puzzle project written in C++ |
+| ✂️ [**Rock Paper Scissors**](https://github.com/shimulshoishob/My-rock-paper-scissor-game) | Python | A rock-paper-scissors game |
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shimulshoishob&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shimulshoishob&theme=default" alt="Contribution summary" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=shimulshoishob&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=shimulshoishob&theme=default&hide_border=true" alt="Streak stats" />
+</picture>
 
 </div>
 
 ---
 
+## 🎯 My Goals
 
-## Let's connect
-
-<div align="center">
-
-<a href="https://github.com/shimulshoishob"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-
-</div>
-
-<br />
+- 📚 Keep learning and strengthen my fundamentals
+- 🛠️ Build meaningful, well-documented projects
+- 🌍 Contribute to open source
+- 🔬 Explore research where **AI, systems and human-computer interaction** meet
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:6366f1,100:06b6d4&section=footer" alt="Footer" />
+
+### 💭 *Learn → Build → Research → Contribute → Repeat*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:6366f1,100:06b6d4&section=footer" width="100%" alt="" />
+
 </div>
